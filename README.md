@@ -16,6 +16,6 @@ Earn the complexity. Make trade-offs explicit. Help the team think. Keep the roo
 ## Elsewhere
 
 - [rubenruizpedreira.es](https://rubenruizpedreira.es) — my site, as an interactive terminal ([source](https://github.com/erxonxi/rubenruizpedreira)).
-- [makeitfunny.es](https://makeitfunny.es) — I also DJ and produce tekno and acidcore as Make It Funny.
+- [makeitfunny.es](https://makeitfunny.es) — I also DJ and produce tekno and acidcore as Make It Funny ([source](https://github.com/erxonxi/makeitfunny-landing-page)).
 
 <sub>Whatever you do, make it funny.</sub>
