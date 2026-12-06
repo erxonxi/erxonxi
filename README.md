@@ -6,8 +6,8 @@ I care about the outcome more than the ticket: owning the result, saying the tra
 
 ## Now
 
-- **[Forjar](https://forjar.dev)** — a modular software factory for coding agents ([forjar-dev](https://github.com/forjar-dev)).
-- **[erxonxi-skills](https://github.com/erxonxi/erxonxi-skills)** — language-agnostic engineering skills for coding agents: architecture, DDD, testing, clean code, infrastructure, frontend, agent workflow (`npx skills add erxonxi/erxonxi-skills`).
+- **[Forjar](https://forjar.dev)** — your coding agents do the work, you approve every change with its proof in front of you. Not usable yet ([forjar-dev](https://github.com/forjar-dev)).
+- **[forjar-dev/skills](https://github.com/forjar-dev/skills)** — my engineering judgment, written down as skills for coding agents: architecture, domain, testing, infrastructure, frontend, plans, review and roadmap (`npx skills add forjar-dev/skills`).
 
 ## How I work
 
